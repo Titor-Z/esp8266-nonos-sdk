@@ -1,6 +1,6 @@
 {
   "name": "esp8266-nonos-sdk",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "乐鑫 ESP8266 Non-OS SDK 本地子集包：头文件、预编译库、链接脚本与烧录数据",
   "dependencies": {}
 }
