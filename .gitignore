@@ -1,0 +1,6 @@
+# 构建与编辑器缓存
+.zig-cache/
+zig-out/
+.cache/
+.DS_Store
+*.bak
